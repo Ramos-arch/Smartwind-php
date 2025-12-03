@@ -1,0 +1,731 @@
+/* ----- Estilo geral ----- */
+
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #e4f6f8;
+}
+
+@font-face {
+  font-family: 'nav';
+  src: url('../Fontes/Roboto-Light.ttf');
+}
+
+@font-face {
+  font-family: 'título' ;
+  src: url('../Fontes/HeadingNowTrial-66Bold.ttf');
+}
+
+@font-face {
+  font-family: 'corpo';
+  src: url('../Fontes/Roboto-Condensed.ttf');
+}
+
+@font-face {
+  font-family: 'footer-t';
+  src: url('../Fontes/Roboto-Medium.ttf');
+}
+
+@font-face {
+    font-family: 'sub_título';
+    src: url('../Fontes/HeadingNowTrial-55Medium.ttf');
+}
+
+/* ----- Barra de navegação ----- */
+.header {
+    position: relative;
+    z-index: 9999;
+}
+nav {
+  background-color: #1972C0;
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* 👈 distribui logo / menu / perfil */
+  box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.5);
+}
+
+/* ----- Imagem da logo ----- */
+.logo-img {
+  height: 100px;
+  width: auto;
+  display: flex;
+}
+
+/* ----- Links da barra ----- */
+.nav-links {
+  list-style: none;
+  display: flex;
+  margin: 0;
+  padding: 0;
+  background-color: #1972C0;
+  border-radius: 6px;
+  margin-left: auto;
+  gap: 25px;
+}
+
+.nav-links li {
+  margin: 0;
+}
+
+.nav-links a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 23px;
+  padding: 10px 20px;
+  display: flex; 
+  transition: background-color 0.3s, color 0.3s;
+  border-radius: 0%;
+  font-style: bold;
+  font-family: 'nav';
+
+}
+
+.perfil {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 8px; /* opcional */
+    margin: 0;
+    padding-left: 10pz  ;
+}
+
+.perfil li {
+    list-style: none;
+}
+
+.perfil img {
+  height: 60px;
+}
+
+.perfil p {
+  padding-top: 14px;  
+  color: #ffffff;
+  font-size: 23px;
+  font-family: 'footer-t', Arial, sans-serif;
+}
+
+
+.nav-links a:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  color: #f7bc1b;
+  border-radius: 0%;
+}
+
+
+/* ----- Responsividade ----- */
+@media (max-width: 600px) {
+  nav {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    width: 100%;
+    margin-left: 0; /* remove empurrão lateral no mobile */
+  }
+}
+
+/* ----- Primeiro Container ----- */
+.promo-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4%;
+  background: linear-gradient(135deg, #ffffff 0%, #00AEEF 100%);
+  max-width: 1500px;
+  width: 75%;
+  min-height: 580px;
+  margin: 60px auto;
+  border-radius: 24px;
+  padding: 30px;
+  box-shadow: 0 12px 50px rgba(0, 0, 0, 0.25);
+  overflow: hidden;
+}
+
+
+/* Container principal do banner */
+.promo-image {
+  position: relative; /* permite posicionar elementos dentro dela */
+  width: 100%;
+height: 850px;
+  overflow: hidden;
+}
+
+/* A imagem de fundo */
+.promo-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Texto sobre a imagem */
+.promo-text {
+  position: absolute;
+  top: 50%;               /* centraliza verticalmente */
+  left: 50%;              /* centraliza horizontalmente */
+  transform: translate(-50%, -50%); /* ajusta o centro exato */
+  color: white;           /* texto branco para contraste */
+  text-align: center;
+  background-color: rgba(0, 0, 0, 0.3); /* fundo semitransparente */
+  padding: 30px 40px;
+  border-radius: 20px;
+  max-width: 80%;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+}
+
+
+/* Ajuste de títulos e parágrafos */
+.promo-text h2 {
+  font-family: 'título';
+  font-size: 2rem;
+  margin-bottom: 15px;
+  font-weight: 900;
+}
+
+.promo-text p {
+  font-family: 'corpo', Arial, sans-serif;
+  font-size: 1.3rem;
+  line-height: 1.6;
+}
+
+
+/* ----- Imagem ----- */
+.reason-image {
+position: relative;
+width: 100%;
+height: 850px;
+overflow: hidden;
+}
+
+.reason-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+
+/* ----- Bloco de texto ----- */
+.slider {
+    position: relative;
+    z-index: 1;
+}
+
+.reason-text {
+  position: absolute;
+  top: 50%;               /* centraliza verticalmente */
+  left: 50%;              /* centraliza horizontalmente */
+  transform: translate(-50%, -50%); /* ajusta o centro exato */
+  color: white;           /* texto branco para contraste */
+  text-align: center;
+  background-color: rgba(0, 0, 0, 0.5); /* fundo semitransparente */
+  padding: 30px 40px;
+  border-radius: 20px;
+  max-width: 80%;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+}
+
+.reason-text h2 {
+  font-family: 'título' ;
+  font-size: 2rem;
+  margin-bottom: 15px;
+  font-weight: 900;
+}
+
+.reason-text p {
+  font-family: 'corpo', Arial, sans-serif;
+  font-size: 1.3rem;
+  line-height: 1.6;
+}
+
+.carousel-indicators{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+   margin: 60px auto;   
+  padding: -10px;
+  width: 300px;
+  border-radius: 10px;
+ 
+}
+
+/* ----- Responsividade ----- */
+@media (max-width: 900px) {
+  .promo-container {
+    flex-direction: column-reverse;
+    text-align: center;
+    width: 90%;
+    padding: 20px;
+    height: auto;
+  }
+
+  .reason-text {
+    padding: 20px;
+  }
+
+  .reason-image img {
+    width: 90%;
+    margin-bottom: 20px;
+  }
+}
+
+
+/* ----- Vídeo principal ----- */
+
+.video-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4%;
+  background-color: #e4f6f8;
+  max-width: 200000vh;
+  width: 100%;
+  min-height: 580px;
+  margin: 60px auto;
+  border-radius: 24px;
+  padding: 30px;
+  overflow: hidden; 
+}
+
+.video {
+  flex: 1 1 45%;
+  display: flex;
+  justify-content: center;
+}
+
+.video video {
+  width: 100%;
+  max-width: 2000px; 
+  height: 650px;
+  border-radius: 12px;
+  object-fit: cover;
+  margin-top: 20px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.35);
+
+}
+
+
+/* ----- Bloco de texto ----- */
+.video-text {
+  width: 500px;
+  background-color: #f3f3f3;
+  border-radius: 20px;
+  padding: 30px 40px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  text-align: left;
+  font-family: 'corpo';
+}
+
+.video-text h2 {
+  font-family: 'título';
+  color: #000;
+  font-size: clamp(1.8rem, 2.3vw, 2.6rem);
+  font-weight: 90;
+  margin-bottom: 15px;
+  line-height: 1.3;
+
+}
+
+/* ----- Responsividade ----- */
+@media (max-width: 900px) {
+  .reason-container {
+    flex-direction: column-reverse;
+    text-align: center;
+    width: 90%;
+    padding: 20px;
+    height: auto;
+  }
+
+  .reason-text {
+    padding: 20px;
+  }
+
+  .reason-image img {
+    width: 90%;
+    margin-bottom: 20px;
+  }
+}
+
+/* ----- Marks ----- */
+
+/* -------------------------------------- */
+/* Layout Principal (Flexbox para Desktop) */
+/* -------------------------------------- */
+#hero-section {
+    display: flex;
+    max-width: 1800px;
+    width: 100%;
+    border-radius: 12px;
+    overflow: hidden;
+    background-color: none;
+    margin: 0 5vh; 
+    justify-content: center; 
+    align-items: center; 
+    gap: 300px
+}
+/* -------------------------------------- */
+/* Coluna de Imagem (Lado Esquerdo) */
+/* -------------------------------------- */
+.image-column {
+    position: relative;
+    flex: 1;
+    min-width: 900px; 
+    height: 400px;     
+    padding: 0;
+}
+
+.image-wrapper {
+    /* Container para permitir a aplicação de sombra e cantos arredondados */
+    border-radius: 100px;
+    overflow: hidden;
+    position: absolute;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.main-wrapper {
+    width: 1000px;   
+    height: 400px;
+    top: 50%;
+    left: 70%;
+    transform: translate(-50%, -50%); /* melhor centralização */
+}
+
+
+.overlay-wrapper {
+    width: 1000px;
+    height: 100%;
+    bottom: 0;
+    right: 0;
+    transform: translate(-20%, 30%); /* Posicionamento da imagem sobreposta, parcialmente para fora */
+    z-index: 2;
+}
+
+.main-image, .overlay-image {
+    width: 1000px;
+    height: 100%;
+    object-fit: cover;
+    display: flex;
+}
+
+/* -------------------------------------- */
+/* Coluna de Conteúdo (Lado Direito) */
+/* -------------------------------------- */
+.content-column {
+    background-color: #ffffff;
+    flex: 1; 
+    padding: 60px 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    border-radius: 12px;
+}
+
+.content-column h1 {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: var(--color-text-dark);
+    margin-bottom: 20px;
+    line-height: 1.2;
+    font-family: 'título';
+}
+
+.highlight {
+    color: var(--color-highlight-blue);
+}
+
+.content-column p {
+    font-size: 1rem;
+    color: #555;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+.content-column strong {
+    font-weight: 700;
+}
+
+/* -------------------------------------- */
+/* Botão CTA */
+/* -------------------------------------- */
+.cta-button {
+    background-color: #1972C0;
+    color: #ffffff;
+    border: none;
+    border-radius: 50px;
+    padding: 15px 30px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    text-transform: uppercase;
+    transition: background-color 0.3s, transform 0.2s;
+    width: fit-content;
+    margin-top: 30px;
+    box-shadow: 0 4px 10px rgba(87, 132, 173, 0.4);
+    font-family: 'sab_título';
+}
+
+.cta-button:hover {
+    background-color: #75dcff; /* Tom mais escuro no hover */
+    transform: translateY(-2px);
+}
+
+.cta-button a{
+    color: #ffffff;
+    text-decoration: none;
+
+
+}
+
+
+/* -------------------------------------- */
+/* Slider de Logos */
+/* -------------------------------------- */
+/* ---------- Slider (tamanho reduzido e responsivo) ---------- */
+
+/* controla a largura máxima do slider para não ficar gigante em telas largas */
+.logo-slider-container {
+  overflow: hidden;
+  width: 100%;
+  max-width: 1200px;    /* ajuste esse valor conforme o layout (ex: 900px, 1100px) */
+  margin: 20px auto;
+  display: flex;
+  align-items: center;
+  padding: 6px 0;       /* um pouco de espaço vertical */
+  box-sizing: border-box;
+}
+
+/* a faixa que desliza — mantenha display:flex para o loop contínuo */
+.logo-slider {
+  display: flex;
+  align-items: center;
+  will-change: transform;
+}
+
+/* tamanho reduzido das logos e espaçamento menor */
+.logo-slider img {
+  height: 32px;         /* <-- diminuir aqui (ex.: 28px / 30px / 32px) */
+  margin-right: 16px;   /* <-- diminuir espaçamento entre logos */
+  display: inline-block;
+  vertical-align: middle;
+  opacity: 1;
+  filter: none;
+  transition: transform 0.25s ease, filter 0.25s ease;
+}
+
+/* hover com brilho azul e leve escala */
+.logo-slider img:hover {
+  filter: drop-shadow(0 0 8px #00AEEF);
+  transform: scale(1.08); /* leve destaque no hover */
+}
+
+/* reduz o gap das imagens duplicadas quando necessário (fallback) */
+.logo-slider img:last-child {
+  margin-right: 0;
+}
+
+/* Regras responsivas: diminui ainda mais em telas pequenas */
+@media (max-width: 900px) {
+  .logo-slider-container { max-width: 900px; }
+  .logo-slider img { height: 28px; margin-right: 12px; }
+}
+
+@media (max-width: 600px) {
+  .logo-slider-container { max-width: 100%; padding: 6px 8px; }
+  .logo-slider img { height: 24px; margin-right: 10px; }
+}
+
+/* Responsividade (Para Telas Menores) */
+@media (max-width: 1024px) {
+    /* Ajusta o layout para empilhar as colunas em telas menores */
+    #hero-section {
+        flex-direction: column;
+    }
+
+    /* Aumenta a altura da coluna de imagem e ajusta posicionamentos */
+    .image-column {
+        min-width: 100%;
+        height: 400px;
+        padding: 0;
+        overflow: visible; /* Permite que as imagens se movam livremente */
+    }
+
+    .design-element {
+        /* Move o elemento de design para cima, servindo como uma barra superior */
+        height: 50px;
+        width: 100%;
+        transform: translateY(0);
+        top: 0;
+        left: 0;
+        z-index: 0;
+    }
+
+    .main-wrapper {
+        width: 80%;
+        height: 70%;
+        top: 30%;
+        left: 50%;
+        transform: translate(-50%, -10%); /* Centraliza mais a imagem principal */
+        z-index: 1;
+    }
+
+    .overlay-wrapper {
+        width: 50%;
+        height: 50%;
+        bottom: auto;
+        top: 50%;
+        right: 5%;
+        transform: translate(0, 0); /* Posiciona a imagem sobreposta no canto superior direito */
+        z-index: 2;
+    }
+
+    /* Padding ajustado para o conteúdo */
+    .content-column {
+        padding: 60px 25px 40px;
+        text-align: center; /* Centraliza o texto */
+        align-items: center; /* Centraliza itens flex */
+    }
+
+    .content-column h1 {
+        font-size: 2rem;
+    }
+
+    .logo-slider-container {
+        width: 90%; /* Limita a largura em dispositivos móveis */
+    }
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+    .content-column h1 {
+        font-size: 1.75rem;
+    }
+} 
+/* ----- Footer principal ----- */
+.footer {
+  background-color: #1972C0;
+  color: #ffffff;
+  padding: 10px;
+  font-family: Arial, sans-serif;
+  height: auto; 
+}
+
+/* ----- Container do footer ----- */
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  max-width: 1100px;
+  margin: 0 auto;
+  gap: 20px; 
+}
+
+/* ----- Seções ----- */
+.footer-about, .footer-links, .footer-contact {
+  flex: 1;
+  min-width: 200px;
+  font-family: 'footer-t';
+}
+
+.footer-about h3 {
+  color: #FEE296;
+  margin-bottom: 6px;
+  font-size: 16px;
+}
+
+.footer-about p {
+  font-size: 13px;
+  color: #ffffff;
+  line-height: 1.4;
+  font-family: 'nav';
+
+}
+
+.footer-links h4,
+.footer-contact h4 {
+  color: #FEE296;
+  margin-bottom: 6px;
+  font-size: 15px;
+  font-family: 'footer-t';
+
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+
+}
+
+.footer-links li {
+  margin-bottom: 5px;
+
+}
+
+.footer-links a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 13px;
+  transition: color 0.3s;
+  font-family: 'nav';
+
+}
+
+.footer-links a:hover {
+  color: #FEE296;
+}
+
+/* ----- Contato ----- */
+.footer-contact p {
+  font-size: 13px;
+  color: #ffffff;
+  margin: 3px 0;
+  font-family: 'nav';
+}
+
+.footer-contact ul {
+  display: flex;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-contact li {
+  margin-bottom: 5px;
+}
+
+.footer-contact img {
+  height: 35px;
+  width: auto;
+  border-radius: 50px;
+  margin-left: 5px;
+}
+
+/* ----- Linha inferior ----- */
+.footer-bottom {
+  text-align: center;
+  margin-top: 10px;
+  border-top: 1px solid #a7a7a717;
+  font-size: 12px;
+  color: #ffffff;
+  padding-top: 8px;
+}
+
+body {
+  margin-bottom: 0;
+}
+
+/* ----- Responsividade ----- */
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+}

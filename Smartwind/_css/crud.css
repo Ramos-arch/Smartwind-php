@@ -1,0 +1,100 @@
+@font-face {
+  font-family: 'nav';
+  src: url('../Fontes/Roboto-Light.ttf');
+}
+
+@font-face {
+  font-family: 'título' ;
+  src: url('../Fontes/HeadingNowTrial-66Bold.ttf');
+}
+
+@font-face {
+  font-family: 'corpo';
+  src: url('../Fontes/Roboto-Condensed.ttf');
+}
+
+@font-face {
+  font-family: 'footer-t';
+  src: url('../Fontes/Roboto-Medium.ttf');
+}
+
+.table-container {
+  max-width: 1800px;
+  margin: 70px auto;
+  margin-bottom: 185px;
+  
+
+
+}
+
+h1 {
+  font-size: 28px;
+  margin-bottom: 22px;
+  font-family: 'título';
+  
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+  border: #000;
+}
+
+th {
+  background-color: #f5f5f5;
+  text-align: left;
+  padding: 10px;
+  font-weight: bold;
+  background-color: #1972c0;
+}
+
+td {
+  border-bottom: 1px solid #ddd;
+  padding: 10px;
+  font-size: 15px;
+  font-family: 'corpo'  ;
+}
+
+tr.highlight {
+  background-color: #f7f7f7;
+}
+
+button {
+  padding: 6px 14px;
+  font-size: 14px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button.edit {
+  background-color: #f7b731;
+  color: #000;
+  margin-right: 5px;
+}
+
+button.delete {
+  background-color: #e74c3c;
+  color: #fff;
+}
+
+button.download {
+  background-color: #1972c0;
+  color: #fff;
+}
+
+button.add {
+  background-color: #2ecc71;
+  color: #fff;
+  margin-left: 10px;
+}
+
+.button-container {
+  text-align: left;
+}
+
+button:hover {
+  opacity: 0.9;
+}
